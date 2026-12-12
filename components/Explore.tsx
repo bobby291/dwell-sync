@@ -24,17 +24,6 @@ const categories = [
   },
 
   {
-    title: "Transportation",
-    description: "Find trans means by book buses, flights and local rides.",
-    image:
-      "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80",
-    icon: Car,
-    iconBg: "bg-blue-100",
-    iconColor: "text-blue-600",
-    href: "/transportation",
-  },
-
-  {
     title: "Logistics",
     description: "Explore the very Fast and reliable delivery services in your city.",
     image:

@@ -25,40 +25,37 @@ export default function Navbar() {
 
   // Desktop dropdown states
   const [productsOpen, setProductsOpen] = useState(false);
-  const [transportationOpen, setTransportationOpen] = useState(false);
-
   // Mobile dropdown states
   const [mobileProductsOpen, setMobileProductsOpen] = useState(false);
-  const [mobileTransportationOpen, setMobileTransportationOpen] =
-    useState(false);
+
 
   // ================= PRODUCTS =================
 
   const productLinks = [
     {
-      name: "Businesses",
+      name: "Dwell Businesses",
       href: "/shop",
       icon: Building2,
     },
     {
-      name: "Services",
+      name: "Dwell Services",
       href: "/works",
       icon: BriefcaseBusiness,
     },
     {
-      name: "Living",
+      name: "Dwell Stays & Living",
       href: "/accomodation",
       icon: Home,
     },
     {
-      name: "Recreation",
+      name: "Dwell Recreation",
       href: "/recreation",
       icon: Utensils,
     },
   ];
 
   // ================= TRANSPORTATION =================
-
+{/**
   const transportationLinks = [
     {
       name: "Flight Bookings",
@@ -81,6 +78,10 @@ export default function Navbar() {
       icon: Truck,
     },
   ];
+
+
+*/}
+  
 
   return (
     <>
@@ -176,8 +177,8 @@ export default function Navbar() {
               </div>
 
               {/* ================= TRANSPORTATION ================= */}
-
-              <div
+             {/**
+               <div
                 className="relative"
                 onMouseEnter={() => setTransportationOpen(true)}
                 onMouseLeave={() => setTransportationOpen(false)}
@@ -199,7 +200,7 @@ export default function Navbar() {
                   />
                 </button>
 
-                {/* Desktop Transportation Dropdown */}
+                {/* Desktop Transportation Dropdown //
 
                 <div
                   className={`absolute left-1/2 top-full w-72 -translate-x-1/2 pt-4 transition-all duration-200 ${
@@ -208,7 +209,7 @@ export default function Navbar() {
                       : "invisible -translate-y-2 opacity-0"
                   }`}
                 >
-                  <div className="overflow-hidden rounded-2xl border border-purple-800/30 bg-[#111122] p-2">
+                <div className="overflow-hidden rounded-2xl border border-purple-800/30 bg-[#111122] p-2">
                     {transportationLinks.map((item) => {
                       const Icon = item.icon;
 
@@ -232,6 +233,8 @@ export default function Navbar() {
                   </div>
                 </div>
               </div>
+              */}
+              
 
               {/* Stories */}
 
@@ -240,15 +243,6 @@ export default function Navbar() {
                 className="text-sm font-medium text-gray-300 transition-all duration-300 hover:text-[#7B61FF]"
               >
                 Explore
-              </Link>
-
-              {/* Browse */}
-
-              <Link
-                href="/browse"
-                className="text-sm font-medium text-gray-300 transition-all duration-300 hover:text-[#7B61FF]"
-              >
-                Browse
               </Link>
             </nav>
 
@@ -444,7 +438,7 @@ export default function Navbar() {
             </div>
 
             {/* ================= MOBILE TRANSPORTATION ================= */}
-
+           {/**
             <div>
               <button
                 type="button"
@@ -476,7 +470,7 @@ export default function Navbar() {
                 />
               </button>
 
-              {/* Mobile Transportation Dropdown */}
+              {/* Mobile Transportation Dropdown //
 
               <div
                 className={`overflow-hidden transition-all duration-300 ease-in-out ${
@@ -513,6 +507,8 @@ export default function Navbar() {
               </div>
             </div>
 
+            */}
+            
             {/* Stories */}
 
             <Link
@@ -530,22 +526,6 @@ export default function Navbar() {
               </span>
             </Link>
 
-            {/* Browse */}
-
-            <Link
-              href="/browse"
-              onClick={() => setIsOpen(false)}
-              className="flex h-11 items-center gap-3 rounded-lg px-3 text-gray-300 transition-all duration-200 hover:bg-purple-600/15 hover:text-white"
-            >
-              <Building2
-                size={18}
-                className="text-[#8B7CFF]"
-              />
-
-              <span className="text-sm font-medium">
-                Browse
-              </span>
-            </Link>
           </div>
 
           {/* Small Divider */}

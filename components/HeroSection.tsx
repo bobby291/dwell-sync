@@ -22,11 +22,6 @@ const services = [
     description: "Shop & discover goods in trend, no slacking!",
     icon: Store,
   },
-    {
-    title: "Mobility",
-    description: "Book flight and find your ride at any time",
-    icon: Car,
-  },
   {
     title: "Logistics",
     description: "Deliver anything once at a time with ease!",
@@ -121,9 +116,9 @@ export default function HeroSection() {
             }}
             className="mt-7 max-w-2xl text-base leading-7 text-gray-400 sm:text-lg"
           >
-            DwellSync is an all-in-one infrastructure ecosystems that connects
-            the living, businesses and services and provide transportation
-            and logistics opportunities to Africans.
+            DwellSync is an all-in-one infrastructure e-commerce  ecosystems that connects
+            the living, businesses and services and provide 
+             logistics opportunities to Africans.
           </motion.p>
 
           {/* =================================================
